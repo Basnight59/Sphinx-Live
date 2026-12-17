@@ -34,6 +34,7 @@ assets/emblem.webp   Sphinx Global Enterprises emblem
 assets/scales.webp   The scales of judgment
 assets/sphinx-method.webp   The SPHINX Method diagram
 BUILD-NOTES.md       how this version was made and what was changed
+docs/GOING-LIVE.md   dev-team guide to connecting a live stream to the viewer
 ```
 
 ## Publishing
