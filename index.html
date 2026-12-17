@@ -32,11 +32,15 @@ dialog{background:#080a0c;color:#ede5d8;padding:8px;border:1px solid #b59653;max
 .screen iframe{position:absolute;inset:0;width:100%;height:100%;border:0}
 .screen .slate{padding:24px}.screen .slate img{width:110px;mix-blend-mode:screen;mask-image:radial-gradient(ellipse,#000 55%,transparent 72%)}
 @media(max-width:700px){.screen:has(.slate){aspect-ratio:auto}.screen .slate{padding:44px 16px 20px}.screen .slate img{width:80px}.screen .slate p{font-size:15px}}
-.badge{position:absolute;top:12px;left:12px;font:bold 12px monospace;letter-spacing:.1em;padding:4px 9px;border-radius:3px;background:#2a3440;color:#cec8bf}.badge.on{background:#e5484d;color:#fff}
+.badge{position:absolute;z-index:2;top:12px;left:12px;font:bold 12px monospace;letter-spacing:.1em;padding:4px 9px;border-radius:3px;background:#2a3440;color:#cec8bf}.badge.on{background:#e5484d;color:#fff}
 .bar{display:flex;justify-content:space-between;align-items:center;gap:12px;flex-wrap:wrap;margin-top:12px}.bar h3{margin:0;font-size:24px}
 .council{display:grid;grid-template-columns:repeat(5,1fr) 1.3fr;gap:10px;margin:14px 0}.council article{padding:14px}.council article p{font-size:14px;margin:6px 0 0}
 .side{display:flex;flex-direction:column;gap:12px}.side article{padding:16px}.side ol{margin:8px 0 0;padding-left:20px;color:#cec8bf;font-size:15px}
 @media(max-width:1000px){.live{grid-template-columns:1fr}.council{grid-template-columns:repeat(2,1fr)}.council .gold{grid-column:1/-1}}
+
+.screen video,.brief video{display:block;width:100%;height:100%;background:#000;object-fit:contain}.screen video{position:absolute;inset:0}
+.brief{margin:22px 0;border:1px solid #293542;border-radius:6px;overflow:hidden;background:#000}.brief figcaption{padding:8px 12px;background:#0d1117}
+.airnote{margin:14px 0 10px;font-size:15px}
 </style>
 <header><span>SPHINX ECOSYSTEM &nbsp; / &nbsp; VETERAN-FOUNDED</span><a href="https://sphinxglobalenterprisescorp.com/">Sphinx Global</a><a href="https://www.sphinxanalysis.com/">Sphinx Analysis</a></header>
 <nav><a class=brand href="#home">SPHINX <em>Live</em></a><a href="#live">Live</a><a href="#challenge">The Challenge</a><a href="#practice">Practice</a><a href="#academy">Academy</a><a href="#schedule">Schedule</a><a href="#library">Library</a><a href="#trust">Your data</a><a class=btn href="#join">Join</a></nav>
@@ -58,8 +62,9 @@ dialog{background:#080a0c;color:#ede5d8;padding:8px;border:1px solid #b59653;max
 <section id=live><small>Sphinx Live / The viewer</small><h2>The Council of Five, <em>live.</em></h2>
 <p>One question goes to five AI models on screen. The host checks their answers against the source record, then makes and records the decision while you watch.</p>
 <div class=live><div>
-<div class=screen id=screen><span class=badge id=badge>OFF AIR</span><div class=slate id=slate><img src="assets/emblem.webp" alt=""><h3>No session on air</h3><p id=slatetext>The next live session will be announced on the Schedule page. Join the list to be told first.</p><div class=row style="justify-content:center"><a class=btn href="#join">Get notified</a><a class="btn secondary" href="#home">Try the demonstration</a></div></div></div>
+<div class=screen id=screen><span class=badge id=badge>OFF AIR · BRIEFING</span><video class=briefing id=briefing controls preload=none playsinline poster="assets/challenge-briefing-poster.webp" aria-label="The SPHINX Challenge briefing, 2 minutes 40 seconds"><source src="assets/challenge-briefing.mp4" type="video/mp4"><a href="assets/challenge-briefing.mp4">Download the Challenge briefing (MP4)</a></video></div>
 <div class=bar><div><h3 id=sessiontitle>Session 1: Does agreement mean accuracy?</h3><small>Captions on · recorded, dated and sealed</small></div><a class="btn secondary" href="#schedule">Schedule</a></div>
+<p id=airnote class=airnote>No session on air. While you wait, watch the Challenge briefing above. The next live session will be announced on the Schedule page.</p><div class=row id=airbtns><a class=btn href="#join">Get notified</a><a class="btn secondary" href="#home">Try the demonstration</a></div>
 <small style="display:block;margin-top:18px">Council board</small>
 <div class=council>
 <article><small>Model 01</small><p>Answer appears here</p></article><article><small>Model 02</small><p>Answer appears here</p></article><article><small>Model 03</small><p>Answer appears here</p></article><article><small>Model 04</small><p>Answer appears here</p></article><article><small>Model 05</small><p>Answer appears here</p></article>
@@ -69,7 +74,7 @@ dialog{background:#080a0c;color:#ede5d8;padding:8px;border:1px solid #b59653;max
 <article><small>Watching tonight</small><ol><li>Note which models agree.</li><li>Ask: did they use the same source?</li><li>Open the record before you decide.</li><li>Write your decision before the host reveals theirs.</li></ol></article>
 <article><small>Your privacy</small><p>The player loads only when you press Play. Until then this page contacts no video service.</p></article>
 </aside></div></section>
-<section id=challenge><small>The SPHINX Challenge</small><h1>Your AI is getting smarter.<br><em>Are you?</em></h1><p>“I am not asking you to believe me. I am inviting you to test me.”</p>
+<section id=challenge><small>The SPHINX Challenge</small><h1>Your AI is getting smarter.<br><em>Are you?</em></h1><p>“I am not asking you to believe me. I am inviting you to test me.”</p><figure class=brief><video class=briefing controls preload=none playsinline poster="assets/challenge-briefing-poster.webp" aria-label="The SPHINX Challenge briefing, 2 minutes 40 seconds"><source src="assets/challenge-briefing.mp4" type="video/mp4"><a href="assets/challenge-briefing.mp4">Download the Challenge briefing (MP4)</a></video><figcaption><small>Watch the briefing · 2 min 40 s</small></figcaption></figure>
 <div id=stage><button onclick="step(1)">Try the exercise →</button></div></section>
 <section id=practice><div class="spread full"><div><small>Practice laboratory / Every session is a lesson</small><h1>Draw a case.<br><em>Defend your decision.</em></h1>
 <p>Choose a level for a random fictional assignment. Use the supplied record or compare independent AI responses. Leave out personal and client information.</p>
@@ -91,7 +96,7 @@ const $=id=>document.getElementById(id);
 function route(){
 let id=location.hash.slice(1),p=['global','analysis'].indexOf(id);
 if(!document.querySelector('main>section#'+(id.match(/^[a-z]+$/)?id:'missing')))id='home';
-document.querySelectorAll('section').forEach(s=>s.classList.toggle('active',s.id===id));
+document.querySelectorAll('video').forEach(v=>v.pause());document.querySelectorAll('section').forEach(s=>s.classList.toggle('active',s.id===id));
 document.querySelectorAll('nav a').forEach(a=>a.classList.toggle('active',a.hash==='#'+id));scrollTo(0,0)
 }
 onhashchange=route;route();
@@ -100,11 +105,10 @@ onhashchange=route;route();
 const STREAM_EMBED='';
 const SESSION_TITLE='Session 1: Does agreement mean accuracy?';
 (function(){$('sessiontitle').textContent=SESSION_TITLE;if(!/^https:\/\//.test(STREAM_EMBED))return;
-$('badge').textContent='LIVE';$('badge').classList.add('on');
-$('slate').querySelector('h3').textContent='On air now';
-$('slatetext').textContent='Press Play to load the player. Questions go in the player chat.';
-const r=$('slate').querySelector('.row');r.innerHTML='<button id=play>▶ Play</button>';
-$('play').onclick=()=>{const f=document.createElement('iframe');f.src=STREAM_EMBED;f.title='Sphinx Live player';f.allow='autoplay; fullscreen; picture-in-picture';f.allowFullscreen=true;f.referrerPolicy='strict-origin-when-cross-origin';$('screen').appendChild(f);$('slate').remove()};})();
+$('badge').textContent='LIVE';$('badge').classList.add('on');$('briefing').remove();
+$('airnote').textContent='On air now. Press Play to load the player.';$('airbtns').remove();
+const s=document.createElement('div');s.className='slate';s.innerHTML='<h3>On air now</h3><button id=play>▶ Play</button>';$('screen').appendChild(s);
+$('play').onclick=()=>{const f=document.createElement('iframe');f.src=STREAM_EMBED;f.title='Sphinx Live player';f.allow='autoplay; fullscreen; picture-in-picture';f.allowFullscreen=true;f.referrerPolicy='strict-origin-when-cross-origin';$('screen').appendChild(f);s.remove()};})();
 
 function judge(ok){$('verdict').textContent=ok?'Correct. Both classes placed eight people. Only the rate doubled.':'Check the totals. Eight people in each group means the number of hires stayed constant.'}
 function step(i){$('stage').innerHTML=[

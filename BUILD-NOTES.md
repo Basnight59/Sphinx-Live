@@ -27,6 +27,8 @@
 - To go live, paste the stream's **public embed address** into `STREAM_EMBED` near the bottom of `index.html`. Never put a stream key in this file: it is public.
 - The player loads only when a viewer presses Play, so the page contacts no video service until then.
 
+**Added the same day: the Challenge briefing video.** A 2 min 40 s slide video with sound (`assets/challenge-briefing.mp4`, 14 MB, 1080p) now appears on the Challenge page and, while no session is on air, in the Live viewer's screen. It is hosted with the site, loads only when a visitor presses play, and pauses when the visitor moves to another section. When a live session starts, the live player takes its place.
+
 **Still open**
 
 - The public address. GitHub Pages is not switched on yet.
