@@ -22,6 +22,11 @@
 
 **Verified after the changes:** every section opens from its link, all images load, the header and footer reach the real websites, and the page shows no script errors.
 
+**Added the same day: the live viewer.** The original Sphinx Live mockup had a live player; the illustrated prototype did not. A new **Live** page restores it: a video screen with an ON AIR / OFF AIR badge, the session title, a council board (five model answers plus Human at the Gate), questions for the host, a viewing guide, and a privacy note.
+
+- To go live, paste the stream's **public embed address** into `STREAM_EMBED` near the bottom of `index.html`. Never put a stream key in this file: it is public.
+- The player loads only when a viewer presses Play, so the page contacts no video service until then.
+
 **Still open**
 
 - The public address. GitHub Pages is not switched on yet.

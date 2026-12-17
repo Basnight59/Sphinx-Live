@@ -11,6 +11,7 @@ Part of the Sphinx ecosystem, alongside [Sphinx Global](https://sphinxglobalente
 | Section | What it does |
 |---|---|
 | **Home** | An interactive demonstration. Five sample answers disagree; you open the source record and choose the headline you can defend. |
+| **Live** | The viewer: the live player, council board and questions for the host. Shows "off air" until a stream address is set. |
 | **The Challenge** | The open invitation to test the Sphinx Method under fair, blind-scored conditions. |
 | **Practice** | Draw a fictional problem by level, record your decision and reasoning, and download your own record. |
 | **Academy** | Lesson 1, Executive Decision-Making: eight principles and a decision exercise. |
