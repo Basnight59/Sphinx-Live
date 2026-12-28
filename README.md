@@ -4,7 +4,7 @@
 
 Sphinx Live is the live-demonstration and practice home of [Sphinx Global Enterprises Corp.](https://sphinxglobalenterprisescorp.com/) It shows the Sphinx Method in action: one question goes to several AI models, and a person checks their answers against the real source before deciding anything.
 
-Part of the Sphinx ecosystem, alongside [Sphinx Global](https://sphinxglobalenterprisescorp.com/) and [Sphinx Analysis](https://www.sphinxanalysis.com/).
+Part of the Sphinx ecosystem, alongside [Sphinx Global](https://sphinxglobalenterprisescorp.com/) and [Sphinx Global Analysis](https://www.sphinxanalysis.com/).
 
 ## What's on the page
 
